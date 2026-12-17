@@ -179,7 +179,7 @@ st.sidebar.info(
     "Try also the main application **[XRDlicious](xrdlicious.com)**, and the generation of **[SQS using ATAT mcsqs](https://atat-sqs.streamlit.app/)**. 🌀 Developed by **[IMPLANT team](https://implant.fs.cvut.cz/)**. 📺 **[Video tutorial](https://youtu.be/v0Xf8TRr7Zs)**. "
     "To ensure better performance, consider compiling the app **locally** on your computer from "
     "**[GitHub](https://github.com/bracerino/icet-sqs-gui)**.\n\n"
-    "📖 If you like this app, please cite **[this publication](https://arxiv.org/abs/2610.11878)**."
+    "📖 If you like this app, please cite **[this publication](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03686/5495791/Benchmarking-Universal-Machine-Learning)**."
 )
 
 update_file_upload_section()

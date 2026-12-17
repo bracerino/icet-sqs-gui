@@ -1345,7 +1345,7 @@ def render_sqs_module():
         st.markdown(
             """
             If you use this application in your work, please cite:
-            1. **This interface (arXiv)**: Lebeda, Miroslav, et al. [Benchmarking Universal Machine-Learning Interatomic Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy Refractory Carbides](https://arxiv.org/abs/2610.11878). arXiv preprint, 2026
+            1. **This interface**: Lebeda, Miroslav, et al. [Benchmarking Universal Machine-Learning Interatomic Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy Refractory Carbides](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03686/5495791/Benchmarking-Universal-Machine-Learning). Journal of Chemical Information and Modeling, 2027
             2. **ICET**: Ångqvist, Mattias, et al. [ICET–A Python library for constructing and sampling alloy cluster expansions](https://doi.org/10.1002/adts.201900015). Advanced Theory and Simulations, 2019
             """
         )
