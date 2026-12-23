@@ -4,6 +4,9 @@
 GUI for generating SQS structures using ICET package. Try the application online at https://icet-sqs.streamlit.app/ or compile it locally (see the manual below). 
 Currently, there is implemented only supercell-specific option.  
 
+📖 **If you like this app, please cite the following publication:**  
+Lebeda, M., et al. Benchmarking Universal Machine-Learning Interatomic Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy Refractory Carbides. *Journal of Chemical Information and Modeling*, 2027. [https://doi.org/10.1021/acs.jcim.6c03686](https://doi.org/10.1021/acs.jcim.6c03686)
+
 **Keep in mind that the online version should be used only for illustrative purposes of the application or light-weight task. For computational demanding tasks, compile the application locally.** 
 
 ![ICET-SQS-GUI workflow illustration](images/Illustration_run.png)

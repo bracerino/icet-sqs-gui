@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you like this app, please cite the publication below."
+title: "ICET-SQS GUI"
+type: software
+authors:
+  - family-names: "Lebeda"
+    given-names: "Miroslav"
+  - family-names: "Drahokoupil"
+    given-names: "Jan"
+  - family-names: "Svoboda"
+    given-names: "Šimon"
+  - family-names: "Vlčák"
+    given-names: "Petr"
+repository-code: "https://github.com/bracerino/icet-sqs-gui"
+url: "https://icet-sqs.streamlit.app/"
+preferred-citation:
+  type: article
+  title: "Benchmarking Universal Machine-Learning Interatomic Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy Refractory Carbides"
+  authors:
+    - family-names: "Lebeda"
+      given-names: "Miroslav"
+    - family-names: "Drahokoupil"
+      given-names: "Jan"
+    - family-names: "Svoboda"
+      given-names: "Šimon"
+    - family-names: "Vlčák"
+      given-names: "Petr"
+  journal: "Journal of Chemical Information and Modeling"
+  year: 2027
+  doi: "10.1021/acs.jcim.6c03686"
+  url: "https://doi.org/10.1021/acs.jcim.6c03686"
